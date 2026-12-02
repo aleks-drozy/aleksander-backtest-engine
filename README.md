@@ -1,5 +1,7 @@
 # aleksander-backtest-engine
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code. Tests, run in CI, decide when it is done.
+
 [![run backtest](https://github.com/aleks-drozy/aleksander-backtest-engine/actions/workflows/run_backtest.yml/badge.svg)](https://github.com/aleks-drozy/aleksander-backtest-engine/actions/workflows/run_backtest.yml)
 [![refresh data](https://github.com/aleks-drozy/aleksander-backtest-engine/actions/workflows/refresh.yml/badge.svg)](https://github.com/aleks-drozy/aleksander-backtest-engine/actions/workflows/refresh.yml)
 
